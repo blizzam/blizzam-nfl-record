@@ -1,0 +1,45 @@
+name: Post the numbers
+
+# Reads the Model's numbers from blizzam.com and commits them. No secret: the repo's own GITHUB_TOKEN makes the commit.
+# Times are Pacific, a few minutes past the hour because GitHub starts late when every schedule asks for the hour itself.
+on:
+  schedule:
+    - cron: "7 6 * * 2" # Tuesday 6 AM: last week's finals
+      timezone: "America/Los_Angeles"
+    - cron: "37 13 * * 2" # Tuesday 1:37 PM: the week's first numbers (some weeks they are out at 12:59), and Monday night's final
+      timezone: "America/Los_Angeles"
+    - cron: "7 9 * * 3,4" # Wednesday and Thursday 9 AM
+      timezone: "America/Los_Angeles"
+    - cron: "37 15 * * 4" # Thursday 3:37 PM: before Thursday night
+      timezone: "America/Los_Angeles"
+    - cron: "7 8 * * 6,0" # Saturday and Sunday 8 AM: before each day's first kickoff
+      timezone: "America/Los_Angeles"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the numbers
+        run: node fetch.mjs
+      # A week that failed left its files as they were, so what changed is whole. The run still ends red.
+      - name: Commit what changed
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '20*.csv' '20*.json' '20*.txt'
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Numbers read $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push || { git pull --rebase && git push; }
