@@ -1,0 +1,15 @@
+home,away,kickoff,predicted_home_margin,built_at,home_score,away_score,error,straight_up,note
+LAR,KC,2026-12-04T01:15:00Z,1.8,2026-12-04T01:01:26Z,10,17,8.8,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+ATL,DET,2026-12-06T18:00:00Z,-7.75,2026-12-06T17:46:35Z,12,20,0.25,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+CHI,JAX,2026-12-06T18:00:00Z,2.31,2026-12-06T17:46:35Z,27,9,15.69,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+CLE,CIN,2026-12-06T18:00:00Z,-6.43,2026-12-06T17:46:35Z,27,10,23.43,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+NO,GB,2026-12-06T18:00:00Z,-5.77,2026-12-06T17:46:35Z,20,33,7.23,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+NYG,SF,2026-12-06T18:00:00Z,-8.77,2026-12-06T17:46:35Z,23,33,1.23,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+TB,LAC,2026-12-06T18:00:00Z,8.03,2026-12-06T17:46:35Z,20,12,0.03,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+TEN,WAS,2026-12-06T18:00:00Z,-5.29,2026-12-06T17:46:35Z,27,20,12.29,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+ARI,PHI,2026-12-06T21:05:00Z,-9.32,2026-12-06T21:02:35Z,39,38,10.32,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+DEN,MIA,2026-12-06T21:05:00Z,16.24,2026-12-06T21:02:35Z,41,10,14.76,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+MIN,CAR,2026-12-06T21:25:00Z,4.5,2026-12-06T21:02:35Z,30,17,8.5,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+NE,BUF,2026-12-06T21:25:00Z,-5.9,2026-12-06T21:02:35Z,26,24,7.9,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+PIT,HOU,2026-12-07T01:20:00Z,-3.43,2026-12-07T01:06:53Z,13,10,6.43,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+SEA,DAL,2026-12-08T01:15:00Z,5.75,2026-12-08T01:07:50Z,36,10,20.25,right,posted Dec 2026 from stored builds; not timestamped before kickoff

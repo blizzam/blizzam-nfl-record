@@ -1,0 +1,15 @@
+home,away,kickoff,predicted_home_margin,built_at,home_score,away_score,error,straight_up,note
+DEN,SEA,2026-10-16T00:15:00Z,-1.12,2026-10-16T00:07:57Z,17,14,4.12,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+JAX,HOU,2026-10-18T13:30:00Z,-1.84,2026-10-18T13:15:53Z,31,34,1.16,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+ATL,CHI,2026-10-18T17:00:00Z,-0.02,2026-10-18T16:45:56Z,23,31,7.98,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+CLE,BAL,2026-10-18T17:00:00Z,-5.89,2026-10-18T16:45:56Z,13,10,8.89,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+IND,TEN,2026-10-18T17:00:00Z,6.91,2026-10-18T16:45:56Z,20,26,12.91,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+NE,NYJ,2026-10-18T17:00:00Z,6.28,2026-10-18T16:45:56Z,26,19,0.72,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+NYG,NO,2026-10-18T17:00:00Z,2.95,2026-10-18T16:45:56Z,27,34,9.95,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+PHI,CAR,2026-10-18T17:00:00Z,0.44,2026-10-18T16:45:56Z,14,25,11.44,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+TB,PIT,2026-10-18T17:00:00Z,0.07,2026-10-18T16:45:56Z,19,26,7.07,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+LAR,ARI,2026-10-18T20:05:00Z,9.14,2026-10-18T19:47:31Z,16,18,11.14,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+KC,LAC,2026-10-18T20:25:00Z,7.36,2026-10-18T19:47:31Z,22,6,8.64,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+LV,BUF,2026-10-18T20:25:00Z,-6.46,2026-10-18T19:47:31Z,30,33,3.46,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+GB,DAL,2026-10-19T00:20:00Z,-1.84,2026-10-19T00:05:59Z,23,13,11.84,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+SF,WAS,2026-10-20T00:15:00Z,8.3,2026-10-20T00:08:06Z,23,17,2.3,right,posted Dec 2026 from stored builds; not timestamped before kickoff

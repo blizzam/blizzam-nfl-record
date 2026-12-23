@@ -1,0 +1,14 @@
+home,away,kickoff,predicted_home_margin,built_at,home_score,away_score,error,straight_up,note
+HOU,IND,2026-11-20T01:15:00Z,9.97,2026-11-20T01:01:59Z,26,3,13.03,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+BUF,MIA,2026-11-22T18:00:00Z,18.62,2026-11-22T17:46:18Z,26,9,1.62,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+CAR,BAL,2026-11-22T18:00:00Z,2.33,2026-11-22T17:46:18Z,35,33,0.33,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+CHI,NO,2026-11-22T18:00:00Z,11.96,2026-11-22T17:46:18Z,21,13,3.96,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+DAL,TEN,2026-11-22T18:00:00Z,8.54,2026-11-22T17:46:18Z,51,30,12.46,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+DET,TB,2026-11-22T18:00:00Z,2.4,2026-11-22T17:46:18Z,31,21,7.6,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+KC,ARI,2026-11-22T18:00:00Z,11.99,2026-11-22T17:46:18Z,34,7,15.01,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+PHI,PIT,2026-11-22T18:00:00Z,-4.96,2026-11-22T17:46:18Z,19,16,7.96,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+LAC,NYJ,2026-11-22T21:05:00Z,1.46,2026-11-22T21:01:55Z,24,27,4.46,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+DEN,LV,2026-11-22T21:25:00Z,12.27,2026-11-22T21:01:55Z,38,24,1.73,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+NYG,JAX,2026-11-22T21:25:00Z,-8.81,2026-11-22T21:01:55Z,23,18,13.81,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+SF,MIN,2026-11-23T01:20:00Z,2.6,2026-11-23T01:07:13Z,35,10,22.4,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+WAS,CIN,2026-11-24T01:15:00Z,-6.54,2026-11-24T01:06:49Z,22,20,8.54,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff

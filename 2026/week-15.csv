@@ -1,0 +1,17 @@
+home,away,kickoff,predicted_home_margin,built_at,home_score,away_score,error,straight_up,note
+LAC,SF,2026-12-18T01:15:00Z,-9.84,2026-12-18T01:02:41Z,21,31,0.16,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+PHI,SEA,2026-12-19T22:00:00Z,-13.04,2026-12-19T21:47:00Z,17,25,5.04,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+BUF,CHI,2026-12-20T01:20:00Z,3.2,2026-12-20T01:06:41Z,34,28,2.8,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+CAR,CIN,2026-12-20T18:00:00Z,-3.55,2026-12-20T17:48:59Z,45,20,28.55,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+GB,MIA,2026-12-20T18:00:00Z,17.82,2026-12-20T17:48:59Z,28,7,3.18,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+HOU,JAX,2026-12-20T18:00:00Z,1.23,2026-12-20T17:48:59Z,10,16,7.23,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+NYG,CLE,2026-12-20T18:00:00Z,-0.65,2026-12-20T17:48:59Z,21,13,8.65,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+PIT,BAL,2026-12-20T18:00:00Z,1.72,2026-12-20T17:48:59Z,13,13,1.72,tie,posted Dec 2026 from stored builds; not timestamped before kickoff
+TB,NO,2026-12-20T18:00:00Z,10.52,2026-12-20T17:48:59Z,20,32,22.52,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+TEN,IND,2026-12-20T18:00:00Z,-0.28,2026-12-20T17:48:59Z,20,14,6.28,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+WAS,ATL,2026-12-20T18:00:00Z,6.51,2026-12-20T17:48:59Z,21,22,7.51,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+ARI,NYJ,2026-12-20T21:05:00Z,-6.07,2026-12-20T21:03:32Z,14,35,14.93,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+LAR,DAL,2026-12-20T21:25:00Z,6.16,2026-12-20T21:16:52Z,30,23,0.84,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+LV,DEN,2026-12-20T21:25:00Z,-8.65,2026-12-20T21:16:52Z,30,31,7.65,right,posted Dec 2026 from stored builds; not timestamped before kickoff
+MIN,DET,2026-12-21T01:20:00Z,1.24,2026-12-21T01:01:46Z,24,27,4.24,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
+KC,NE,2026-12-22T01:15:00Z,8.04,2026-12-22T01:07:50Z,20,23,11.04,wrong,posted Dec 2026 from stored builds; not timestamped before kickoff
