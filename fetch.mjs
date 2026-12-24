@@ -20,11 +20,12 @@ const weekName = (n) => ROUNDS[n] ?? `Week ${n}`;
 export const FIRST_POSTED = 16; // the record's first week
 const DUE_HOUR = 13; // Tuesday 1 PM Pacific: from then on, a week with no numbers is a fault
 const PACIFIC = "America/Los_Angeles", LAST_READ = "last-read.json";
-// When the numbers are read, Pacific: a weekday (0 is Sunday) and a time.
+// When the numbers are read, Pacific: a weekday (0 is Sunday), a time, and the column that keeps the number read then.
 export const READS_AT = [
-  [2, "06:07"], [2, "13:37"], // last week's finals; this week's first numbers
-  [4, "11:07"],
-  [6, "09:37"],
+  [2, "06:07"], // last week's finals
+  [2, "13:37", "tuesday"], // this week's first numbers
+  [4, "11:07", "thursday"],
+  [6, "09:37", "saturday"],
 ];
 // And by the kickoffs on file: once for each kickoff time, from this long before it, and that morning in case it is missed.
 export const CLOSE_MS = 75 * 60_000, GAME_DAY = "08:07";
@@ -33,6 +34,9 @@ const DAY_MS = 86_400_000;
 
 export const FIELDS = ["home", "away", "kickoff", "predicted_home_margin", "built_at", "home_score", "away_score", "error",
   "straight_up", "note"];
+// A week's files carry four more, beside the newest number: what it was at each of those reads and at the one before kickoff.
+export const MOMENTS = [...READS_AT.map(([, , name]) => name).filter(Boolean), "close"];
+const COLUMNS = FIELDS.flatMap((k) => k === "predicted_home_margin" ? [k, ...MOMENTS] : [k]);
 export const LATE = "posted after kickoff";
 
 // The club names ThePredictionTracker uses.
@@ -59,6 +63,9 @@ const near = (g, now) => Date.parse(g.kickoff) - LOCK_MS <= now;
 const inZone = (t, timeZone, more) => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone, hourCycle: "h23",
   year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", ...more }).formatToParts(t).map((p) => [p.type, p.value]));
 
+const pacific = (t) => { const p = inZone(t, PACIFIC); return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`; };
+/** Days since Week 1's Tuesday, Pacific. */
+const dayOf = (t) => Math.round((Date.parse(pacific(t).slice(0, 10)) - Date.parse(WEEK_ONE)) / DAY_MS);
 const stamp = (t) => `${new Date(t).toISOString().slice(0, 19)}Z`;
 /** A Pacific day and time as a moment: 8 hours behind UTC, 7 in summer. */
 const momentOf = (day, time) => {
@@ -68,15 +75,13 @@ const momentOf = (day, time) => {
 
 /** The weeks this run reads, last week's (for its finals) and this one's, and whether each one's numbers are due. */
 export function weeksAt(now) {
-  const p = inZone(now, PACIFIC);
-  const days = Math.round((Date.parse(`${p.year}-${p.month}-${p.day}`) - Date.parse(WEEK_ONE)) / 86_400_000);
+  const days = dayOf(now), hour = Number(pacific(now).slice(11, 13));
   const n = Math.floor(days / 7) + 1, week = Math.min(n, LAST_WEEK);
   if (n > LAST_WEEK + 2) return []; // the Super Bowl is played in the second week after its Tuesday, and graded in the third
   return [week - 1, week].filter((w) => w >= FIRST_POSTED)
-    .map((w) => ({ week: w, due: w < n || days % 7 > 0 || Number(p.hour) >= DUE_HOUR }));
+    .map((w) => ({ week: w, due: w < n || days % 7 > 0 || hour >= DUE_HOUR }));
 }
 
-const pacific = (t) => { const p = inZone(t, PACIFIC); return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`; };
 /** Every read due from one moment to another, oldest first, for the kickoffs on file. */
 function dueTimes(from, to, kickoffs) {
   const day = (t) => pacific(t).slice(0, 10), games = new Set(kickoffs.map(day)), out = kickoffs.map((k) => k - CLOSE_MS);
@@ -129,6 +134,15 @@ export function graded(g) {
     straight_up: won === 0 ? "tie" : m === 0 ? "no pick" : m > 0 === won > 0 ? "right" : "wrong" };
 }
 
+/**
+ * The columns a read at `now` fills for a game: its week's own Tuesday, Thursday or Saturday, from that day's time to midnight,
+ * and the close, from 75 minutes before its kickoff. Each is filled once; a read never made leaves its own empty.
+ */
+const momentsAt = (g, week, now) => [
+  ...READS_AT.filter(([weekday, time, name]) => name && dayOf(now) === (week - 1) * 7 + weekday - 2 && pacific(now).slice(11) >= time).map(([, , name]) => name),
+  ...(Date.parse(g.kickoff) - CLOSE_MS <= now ? ["close"] : []),
+];
+
 /** The week's file after this answer. Null: no numbers yet, and none due. Throws rather than lose anything on file. */
 export function merge(file, answer, now, due) {
   const next = new Map(answer.games.map((g) => [id(g), g]));
@@ -143,16 +157,20 @@ export function merge(file, answer, now, due) {
     return null;
   }
   const was = new Map((file?.games ?? []).map((g) => [id(g), g]));
-  return { ...answer, games: answer.games.map((g) => {
-    if (!near(g, now)) return g;
-    const old = was.get(id(g));
+  return { ...answer, games: answer.games.map((game) => {
+    const old = was.get(id(game));
+    const g = Object.fromEntries(COLUMNS.map((k) => [k, MOMENTS.includes(k) ? old?.[k] ?? null : game[k]]));
+    if (!near(g, now)) {
+      for (const k of momentsAt(g, answer.week, now)) g[k] ??= g.predicted_home_margin;
+      return g;
+    }
     if (old && old.predicted_home_margin !== null) return graded({ ...g, predicted_home_margin: old.predicted_home_margin, built_at: old.built_at, note: old.note });
     return g.predicted_home_margin === null ? g : { ...g, note: LATE };
   }) };
 }
 
 const cell = (v) => v === null ? "" : /[",\n]/.test(String(v)) ? `"${String(v).replaceAll('"', '""')}"` : String(v);
-const csvOf = (games) => [FIELDS, ...games.map((g) => FIELDS.map((k) => g[k]))].map((r) => r.map(cell).join(",") + "\n").join("");
+const csvOf = (games) => [COLUMNS, ...games.map((g) => COLUMNS.map((k) => g[k]))].map((r) => r.map(cell).join(",") + "\n").join("");
 
 /** To one decimal, a half away from zero, never "-0.0". */
 export function tenth(margin) {
