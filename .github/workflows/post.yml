@@ -1,9 +1,9 @@
 name: Post the numbers
 
-# Reads the Model's numbers from blizzam.com and commits them. No secret: the repo's own GITHUB_TOKEN makes the commit.
-# It comes twice an hour because GitHub can start a run hours late: fetch.mjs holds the times the numbers are read, and a run
-# makes the read that is owed or does nothing. Four minutes after each of those times, and never on the hour, when every
-# schedule asks at once.
+# Reads the Model's numbers from blizzam.com and commits them, with the page's tables. No secret: the repo's own
+# GITHUB_TOKEN makes the commit. It comes twice an hour because GitHub can start a run hours late: fetch.mjs holds the times
+# the numbers are read, and a run makes the read that is owed or does nothing. Never on the hour, when every schedule asks
+# at once.
 on:
   schedule:
     - cron: "11,41 * * * *"
@@ -29,12 +29,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- '20*.csv' '20*.json' '20*.txt'
+          git add -- '20*.csv' '20*.json' '20*.txt' README.md
           if [ -f last-read.json ]; then git add -- last-read.json; fi
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
           fi
-          if git diff --cached --quiet -- ':!last-read.json'; then none=", none changed"; else none=""; fi
+          if git diff --cached --quiet -- ':!last-read.json' ':!README.md'; then none=", none changed"; else none=""; fi
           git commit -m "Numbers read $(date -u '+%Y-%m-%d %H:%M UTC')$none"
           git push || { git pull --rebase && git push; }

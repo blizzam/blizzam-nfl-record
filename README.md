@@ -1,51 +1,50 @@
-# Blizzam NFL record
+# NFL predictions, posted before kickoff
 
-The Blizzam NFL Model's predicted home margin for every NFL game of the 2026 season, committed here before kickoff and
-graded after. The Model is on [blizzam.com](https://blizzam.com), and
-[How the Model works](https://blizzam.com/help#model) says what goes into it.
+Blizzam's Model predicts the winner and margin of every NFL game. We post the numbers here before each game and score them
+after. See them next to the betting line at [blizzam.com](https://blizzam.com/matchups).
 
-For information, not betting advice.
+<!-- fetch.mjs writes from here -->
 
-## How to read a file
+## Week 16
 
-Each week has one table, as `2026/week-16.csv` and, with the same rows, `2026/week-16.json`. One row is one game.
+| Kickoff (ET) | Game | The Model says |
+| --- | --- | --- |
+| Thu 8:15 PM | [Texans at Eagles](https://blizzam.com/h2h/2026_16_HOU_PHI) | Texans by 7 |
+| Fri 1:00 PM | [Packers at Bears](https://blizzam.com/h2h/2026_16_GB_CHI) | Bears by 3.7 |
+| Fri 4:30 PM | [Bills at Broncos](https://blizzam.com/h2h/2026_16_BUF_DEN) | Bills by 3 |
+| Fri 8:15 PM | [Rams at Seahawks](https://blizzam.com/h2h/2026_16_LA_SEA) | Seahawks by 3.4 |
+| Sat 4:30 PM | [Bengals at Colts](https://blizzam.com/h2h/2026_16_CIN_IND) | Bengals by 8.8 |
+| Sat 8:00 PM | [Commanders at Vikings](https://blizzam.com/h2h/2026_16_WAS_MIN) | Vikings by 7.9 |
+| Sun 1:00 PM | [Buccaneers at Falcons](https://blizzam.com/h2h/2026_16_TB_ATL) | Buccaneers by 4.9 |
+| Sun 1:00 PM | [Browns at Ravens](https://blizzam.com/h2h/2026_16_CLE_BAL) | Ravens by 1.9 |
+| Sun 1:00 PM | [Chargers at Dolphins](https://blizzam.com/h2h/2026_16_LAC_MIA) | Chargers by 6 |
+| Sun 1:00 PM | [Cardinals at Saints](https://blizzam.com/h2h/2026_16_ARI_NO) | Saints by 8.6 |
+| Sun 1:00 PM | [Patriots at Jets](https://blizzam.com/h2h/2026_16_NE_NYJ) | Patriots by 1.4 |
+| Sun 1:00 PM | [Panthers at Steelers](https://blizzam.com/h2h/2026_16_CAR_PIT) | Panthers by 4.8 |
+| Sun 4:05 PM | [Titans at Raiders](https://blizzam.com/h2h/2026_16_TEN_LV) | Raiders by 1.1 |
+| Sun 4:25 PM | [49ers at Chiefs](https://blizzam.com/h2h/2026_16_SF_KC) | Even |
+| Sun 8:20 PM | [Jaguars at Cowboys](https://blizzam.com/h2h/2026_16_JAX_DAL) | Jaguars by 4.7 |
+| Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 11.6 |
 
-| Column | What it is |
-| --- | --- |
-| `home`, `away` | The two clubs |
-| `kickoff` | Kickoff, in UTC |
-| `predicted_home_margin` | Points the Model has the home club winning by. `3.5` is the home club by 3.5; `-3.5` is the visitors by 3.5 |
-| `built_at` | When the Model made that number, in UTC |
-| `home_score`, `away_score` | The final score, blank until the game is final |
-| `error` | Points between the prediction and the result |
-| `straight_up` | Did the Model have the winner? `right`, `wrong`, `tie` (the game was tied) or `no pick` (the Model had it even) |
-| `note` | Anything to know about the row, such as why a game has no number |
+Updated Thu Dec 24, 11:31 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
-`2026/week-16-tracker.csv` and `2026/week-16-tracker.txt` hold the same predictions to one decimal, in the layout
-[ThePredictionTracker](https://www.thepredictiontracker.com) uses. They stop at the week's first kickoff.
+## Results
 
-## How to check that a number came before kickoff
+The first results go up after tonight's game.
 
-Open a week's file, choose History, and compare each commit's time with the game's `kickoff`. This repo's own job makes
-every commit to a week's files from Week 16 on, and the Actions tab shows each run for 90 days.
+## Check us
 
-- Numbers are read on Tuesday afternoon, on Wednesday morning, three times on Thursday, and twice before the first kickoff
-  on Saturday and on Sunday. A number can move until its game is near.
-- GitHub can start a run hours late, so the job comes twice an hour and makes the read that is owed. `last-read.json` says
-  which read was made last, when, and when the next one is due.
-- From ten minutes before a game's kickoff its number here never changes. The last one posted is the one graded.
-- The site can update after the last run here, so a graded number can differ a little from the site's.
-- A number that got here too late says "posted after kickoff" in its note.
+Open [this week's file](2026/week-16.csv) and click **History** to see when each number was posted. We post on
+Tuesday, Thursday and Saturday, and once more about an hour before each kickoff.
 
-**Weeks 1-15 are not timestamped.** They were posted together in December 2026 from the site's stored builds, and their
-rows say so. The before-kickoff proof starts with Week 16.
+<!-- to here -->
 
-- Week 1 has no Model numbers: none from before kickoff was kept.
-- Weeks 2-12 come from an earlier version of the Model, which started from the betting market's line and adjusted it. From
-  Week 13 the Model makes its own number.
+## More from Blizzam
 
-## Licence and credit
+[This week's games](https://blizzam.com/matchups) · [Team ranks](https://blizzam.com/ranks) ·
+[How the Model works](https://blizzam.com/help#model) ·
+[What each Circa Survivor entry is worth](https://survivor.blizzam.com/circa-survivor)
 
-The Model's numbers are free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Blizzam".
-
-Results: [nflverse](https://nflverse.com), CC BY 4.0.
+For information, not betting advice. Free to use with credit to Blizzam
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Game results: [nflverse](https://nflverse.com), CC BY 4.0.
+[What each column means](DETAILS.md).
