@@ -1,19 +1,11 @@
 name: Post the numbers
 
 # Reads the Model's numbers from blizzam.com and commits them. No secret: the repo's own GITHUB_TOKEN makes the commit.
-# Times are Pacific, a few minutes past the hour because GitHub starts late when every schedule asks for the hour itself.
+# It comes every hour because GitHub can start a run hours late: fetch.mjs holds the times the numbers are read, and a run
+# makes the read that is owed or does nothing. Off the hour, when every schedule asks at once.
 on:
   schedule:
-    - cron: "7 6 * * 2" # Tuesday 6 AM: last week's finals
-      timezone: "America/Los_Angeles"
-    - cron: "37 13 * * 2" # Tuesday 1:37 PM: the week's first numbers (some weeks they are out at 12:59), and Monday night's final
-      timezone: "America/Los_Angeles"
-    - cron: "7 9 * * 3,4" # Wednesday and Thursday 9 AM
-      timezone: "America/Los_Angeles"
-    - cron: "37 15 * * 4" # Thursday 3:37 PM: before Thursday night
-      timezone: "America/Los_Angeles"
-    - cron: "7 8 * * 6,0" # Saturday and Sunday 8 AM: before each day's first kickoff
-      timezone: "America/Los_Angeles"
+    - cron: "41 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -37,9 +29,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- '20*.csv' '20*.json' '20*.txt'
+          if [ -f last-read.json ]; then git add -- last-read.json; fi
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
           fi
-          git commit -m "Numbers read $(date -u '+%Y-%m-%d %H:%M UTC')"
+          if git diff --cached --quiet -- ':!last-read.json'; then none=", none changed"; else none=""; fi
+          git commit -m "Numbers read $(date -u '+%Y-%m-%d %H:%M UTC')$none"
           git push || { git pull --rebase && git push; }

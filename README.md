@@ -26,11 +26,13 @@ Each week has one table, as `2026/week-16.csv` and, with the same rows, `2026/we
 
 ## How to check that a number came before kickoff
 
-Open a week's file, choose History, and compare each commit's time with the game's `kickoff`. This repo's own scheduled
-run makes every commit from Week 16 on, and the Actions tab shows that run for 90 days.
+Open a week's file, choose History, and compare each commit's time with the game's `kickoff`. This repo's own job makes
+every commit to a week's files from Week 16 on, and the Actions tab shows each run for 90 days.
 
-- Numbers are read on Tuesday afternoon, on Wednesday and Thursday morning, and again before the Thursday, Saturday and
-  Sunday games. A number can move until its game is near.
+- Numbers are read on Tuesday afternoon, on Wednesday morning, three times on Thursday, and twice before the first kickoff
+  on Saturday and on Sunday. A number can move until its game is near.
+- GitHub can start a run hours late, so the job comes every hour and makes the read that is owed. `last-read.json` says
+  which read was made last, and when.
 - From ten minutes before a game's kickoff its number here never changes. The last one posted is the one graded.
 - The site can update after the last run here, so a graded number can differ a little from the site's.
 - A number that got here too late says "posted after kickoff" in its note.
