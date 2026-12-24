@@ -31,8 +31,8 @@ every commit to a week's files from Week 16 on, and the Actions tab shows each r
 
 - Numbers are read on Tuesday afternoon, on Wednesday morning, three times on Thursday, and twice before the first kickoff
   on Saturday and on Sunday. A number can move until its game is near.
-- GitHub can start a run hours late, so the job comes every hour and makes the read that is owed. `last-read.json` says
-  which read was made last, and when.
+- GitHub can start a run hours late, so the job comes twice an hour and makes the read that is owed. `last-read.json` says
+  which read was made last, when, and when the next one is due.
 - From ten minutes before a game's kickoff its number here never changes. The last one posted is the one graded.
 - The site can update after the last run here, so a graded number can differ a little from the site's.
 - A number that got here too late says "posted after kickoff" in its note.

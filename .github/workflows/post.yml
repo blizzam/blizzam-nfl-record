@@ -1,11 +1,12 @@
 name: Post the numbers
 
 # Reads the Model's numbers from blizzam.com and commits them. No secret: the repo's own GITHUB_TOKEN makes the commit.
-# It comes every hour because GitHub can start a run hours late: fetch.mjs holds the times the numbers are read, and a run
-# makes the read that is owed or does nothing. Off the hour, when every schedule asks at once.
+# It comes twice an hour because GitHub can start a run hours late: fetch.mjs holds the times the numbers are read, and a run
+# makes the read that is owed or does nothing. Four minutes after each of those times, and never on the hour, when every
+# schedule asks at once.
 on:
   schedule:
-    - cron: "41 * * * *"
+    - cron: "11,41 * * * *"
   workflow_dispatch:
 
 permissions:

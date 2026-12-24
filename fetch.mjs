@@ -6,8 +6,8 @@
 // record does not carry, or a game or a number gone missing stops that week with its files left as they were, and the run
 // ends red. Once a game is near its kickoff, its number on file never changes: only the score and the grade are added.
 //
-// GitHub can start a scheduled run hours late, or not at all. So the job comes every hour and makes the read that is owed,
-// once: last-read.json says which one was made last. A run by hand always reads.
+// GitHub can start a scheduled run hours late, or not at all. So the job comes twice an hour and makes the read that is owed,
+// once: last-read.json says which one was made last and when the next is due. A run by hand always reads.
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -48,6 +48,13 @@ const near = (g, now) => Date.parse(g.kickoff) - LOCK_MS <= now;
 const inZone = (t, timeZone, more) => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone, hourCycle: "h23",
   year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", ...more }).formatToParts(t).map((p) => [p.type, p.value]));
 
+const stamp = (t) => `${new Date(t).toISOString().slice(0, 19)}Z`;
+/** A Pacific day and time as a moment: 8 hours behind UTC, 7 in summer. */
+const momentOf = (day, time) => {
+  const at = Date.parse(`${day}T${time}:00Z`) + 8 * 3_600_000;
+  return inZone(at, PACIFIC).hour === time.slice(0, 2) ? at : at - 3_600_000;
+};
+
 /** The weeks this run reads, last week's (for its finals) and this one's, and whether each one's numbers are due. */
 export function weeksAt(now) {
   const p = inZone(now, PACIFIC);
@@ -65,6 +72,16 @@ export function lastOf(now) {
     const day = new Date(today - back * 86_400_000);
     const at = READS_AT.filter(([d, t]) => d === day.getUTCDay() && (back || t <= clock)).map(([, t]) => t).sort().at(-1);
     if (at) return `${day.toISOString().slice(0, 10)} ${at}`;
+  }
+}
+
+/** When the next of them is due, after now. */
+export function nextOf(now) {
+  const p = inZone(now, PACIFIC), today = Date.parse(`${p.year}-${p.month}-${p.day}`);
+  for (let on = 0; ; on++) {
+    const day = new Date(today + on * 86_400_000);
+    const at = READS_AT.filter(([d]) => d === day.getUTCDay()).map(([, t]) => momentOf(day.toISOString().slice(0, 10), t)).filter((m) => m > now).sort((a, b) => a - b)[0];
+    if (at) return at;
   }
 }
 
@@ -212,8 +229,8 @@ export async function run({ now = Date.now(), say = console.log, scheduled = fal
       say(`::error::${weekName(n)} was not written: ${e.message}`);
     }
   }
-  // Only a whole read counts as made: after a red one the next hour's run tries again.
-  if (!failed) await put(path, `${JSON.stringify({ read_for: at, zone: PACIFIC, made_at: `${new Date(now).toISOString().slice(0, 19)}Z` }, null, 1)}\n`);
+  // Only a whole read counts as made: after a red one the next run tries again.
+  if (!failed) await put(path, `${JSON.stringify({ read_for: at, zone: PACIFIC, made_at: stamp(now), next_read: stamp(nextOf(now)) }, null, 1)}\n`);
   return failed;
 }
 
