@@ -11,22 +11,22 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | --- | --- | --- |
 | Thu 8:15 PM | [Texans at Eagles](https://blizzam.com/h2h/2026_16_HOU_PHI) | Texans by 6.9 |
 | Fri 1:00 PM | [Packers at Bears](https://blizzam.com/h2h/2026_16_GB_CHI) | Bears by 3.6 |
-| Fri 4:30 PM | [Bills at Broncos](https://blizzam.com/h2h/2026_16_BUF_DEN) | Bills by 2.8 |
+| Fri 4:30 PM | [Bills at Broncos](https://blizzam.com/h2h/2026_16_BUF_DEN) | Bills by 2.7 |
 | Fri 8:15 PM | [Rams at Seahawks](https://blizzam.com/h2h/2026_16_LA_SEA) | Seahawks by 3 |
-| Sat 4:30 PM | [Bengals at Colts](https://blizzam.com/h2h/2026_16_CIN_IND) | Bengals by 8.7 |
+| Sat 4:30 PM | [Bengals at Colts](https://blizzam.com/h2h/2026_16_CIN_IND) | Bengals by 9 |
 | Sat 8:00 PM | [Commanders at Vikings](https://blizzam.com/h2h/2026_16_WAS_MIN) | Vikings by 7.8 |
-| Sun 1:00 PM | [Buccaneers at Falcons](https://blizzam.com/h2h/2026_16_TB_ATL) | Buccaneers by 4.8 |
-| Sun 1:00 PM | [Browns at Ravens](https://blizzam.com/h2h/2026_16_CLE_BAL) | Ravens by 1.2 |
+| Sun 1:00 PM | [Buccaneers at Falcons](https://blizzam.com/h2h/2026_16_TB_ATL) | Buccaneers by 5.1 |
+| Sun 1:00 PM | [Browns at Ravens](https://blizzam.com/h2h/2026_16_CLE_BAL) | Ravens by 1.3 |
 | Sun 1:00 PM | [Chargers at Dolphins](https://blizzam.com/h2h/2026_16_LAC_MIA) | Chargers by 5.8 |
-| Sun 1:00 PM | [Cardinals at Saints](https://blizzam.com/h2h/2026_16_ARI_NO) | Saints by 8.6 |
+| Sun 1:00 PM | [Cardinals at Saints](https://blizzam.com/h2h/2026_16_ARI_NO) | Saints by 8.4 |
 | Sun 1:00 PM | [Patriots at Jets](https://blizzam.com/h2h/2026_16_NE_NYJ) | Patriots by 1.4 |
 | Sun 1:00 PM | [Panthers at Steelers](https://blizzam.com/h2h/2026_16_CAR_PIT) | Panthers by 4.8 |
 | Sun 4:05 PM | [Titans at Raiders](https://blizzam.com/h2h/2026_16_TEN_LV) | Raiders by 1.2 |
-| Sun 4:25 PM | [49ers at Chiefs](https://blizzam.com/h2h/2026_16_SF_KC) | 49ers by 0.1 |
+| Sun 4:25 PM | [49ers at Chiefs](https://blizzam.com/h2h/2026_16_SF_KC) | Chiefs by 0.1 |
 | Sun 8:20 PM | [Jaguars at Cowboys](https://blizzam.com/h2h/2026_16_JAX_DAL) | Jaguars by 4.6 |
-| Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 11.6 |
+| Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 11.8 |
 
-Updated Fri Dec 25, 11:50 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
+Updated Fri Dec 25, 3:20 PM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
 ## Results
 
