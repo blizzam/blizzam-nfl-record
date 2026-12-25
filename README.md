@@ -10,7 +10,7 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Kickoff (ET) | Game | The Model says |
 | --- | --- | --- |
 | Thu 8:15 PM | [Texans at Eagles](https://blizzam.com/h2h/2026_16_HOU_PHI) | Texans by 6.9 |
-| Fri 1:00 PM | [Packers at Bears](https://blizzam.com/h2h/2026_16_GB_CHI) | Bears by 3.7 |
+| Fri 1:00 PM | [Packers at Bears](https://blizzam.com/h2h/2026_16_GB_CHI) | Bears by 3.6 |
 | Fri 4:30 PM | [Bills at Broncos](https://blizzam.com/h2h/2026_16_BUF_DEN) | Bills by 2.8 |
 | Fri 8:15 PM | [Rams at Seahawks](https://blizzam.com/h2h/2026_16_LA_SEA) | Seahawks by 3 |
 | Sat 4:30 PM | [Bengals at Colts](https://blizzam.com/h2h/2026_16_CIN_IND) | Bengals by 8.7 |
@@ -26,7 +26,7 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Sun 8:20 PM | [Jaguars at Cowboys](https://blizzam.com/h2h/2026_16_JAX_DAL) | Jaguars by 4.6 |
 | Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 11.6 |
 
-Updated Fri Dec 25, 11:10 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
+Updated Fri Dec 25, 11:50 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
 ## Results
 
