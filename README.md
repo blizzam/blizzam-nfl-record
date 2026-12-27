@@ -26,13 +26,13 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Sun 8:20 PM | [Jaguars at Cowboys](https://blizzam.com/h2h/2026_16_JAX_DAL) | Jaguars by 4.6 |
 | Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 11.9 |
 
-Updated Sat Dec 26, 6:50 PM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
+Updated Sun Dec 27, 11:10 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
 ## Results
 
 | Week | Picked the winner | Average miss (points) |
 | --- | --- | --- |
-| Week 16 | 4 of 4 | 2.5 |
+| Week 16 | 5 of 6 | 5.6 |
 
 ## Check us
 
