@@ -109,10 +109,10 @@
    "saturday": -5.61,
    "close": -5.88,
    "built_at": "2026-12-27T16:49:17Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 9,
+   "away_score": 26,
+   "error": 11.12,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -125,10 +125,10 @@
    "saturday": 1.22,
    "close": 0.89,
    "built_at": "2026-12-27T16:49:17Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 23,
+   "away_score": 20,
+   "error": 2.11,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -141,10 +141,10 @@
    "saturday": -5.74,
    "close": -6.02,
    "built_at": "2026-12-27T16:49:17Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 20,
+   "away_score": 22,
+   "error": 4.02,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -157,10 +157,10 @@
    "saturday": 8.39,
    "close": 8.46,
    "built_at": "2026-12-27T16:49:17Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 41,
+   "away_score": 16,
+   "error": 16.54,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -173,10 +173,10 @@
    "saturday": -1.45,
    "close": -1.49,
    "built_at": "2026-12-27T16:49:17Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 34,
+   "away_score": 0,
+   "error": 35.49,
+   "straight_up": "wrong",
    "note": null
   },
   {
@@ -189,10 +189,10 @@
    "saturday": -4.39,
    "close": -4.51,
    "built_at": "2026-12-27T16:49:17Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 6,
+   "away_score": 16,
+   "error": 5.49,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -205,10 +205,10 @@
    "saturday": 1.72,
    "close": 1.6,
    "built_at": "2026-12-27T20:12:21Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 16,
+   "away_score": 10,
+   "error": 4.4,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -221,10 +221,10 @@
    "saturday": 0.07,
    "close": -0.14,
    "built_at": "2026-12-27T20:12:21Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 20,
+   "away_score": 9,
+   "error": 11.14,
+   "straight_up": "wrong",
    "note": null
   },
   {
@@ -237,10 +237,10 @@
    "saturday": -4.62,
    "close": -5.25,
    "built_at": "2026-12-28T00:08:22Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 24,
+   "away_score": 30,
+   "error": 0.75,
+   "straight_up": "right",
    "note": null
   },
   {
@@ -252,7 +252,7 @@
    "thursday": 11.62,
    "saturday": 12.01,
    "close": null,
-   "built_at": "2026-12-28T00:08:22Z",
+   "built_at": "2026-12-28T16:02:48Z",
    "home_score": null,
    "away_score": null,
    "error": null,
