@@ -24,9 +24,9 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Sun 4:05 PM | [Titans at Raiders](https://blizzam.com/h2h/2026_16_TEN_LV) | Raiders by 1.6 |
 | Sun 4:25 PM | [49ers at Chiefs](https://blizzam.com/h2h/2026_16_SF_KC) | 49ers by 0.1 |
 | Sun 8:20 PM | [Jaguars at Cowboys](https://blizzam.com/h2h/2026_16_JAX_DAL) | Jaguars by 5.3 |
-| Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 11.9 |
+| Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 12 |
 
-Updated Mon Dec 28, 11:10 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
+Updated Mon Dec 28, 7:05 PM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
 ## Results
 
