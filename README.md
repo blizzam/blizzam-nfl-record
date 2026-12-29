@@ -26,7 +26,7 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Sun 8:20 PM | [Jaguars at Cowboys](https://blizzam.com/h2h/2026_16_JAX_DAL) | Jaguars by 5.3 |
 | Mon 8:15 PM | [Giants at Lions](https://blizzam.com/h2h/2026_16_NYG_DET) | Lions by 12 |
 
-Updated Mon Dec 28, 7:05 PM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
+Updated Tue Dec 29, 9:10 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
 ## Results
 
