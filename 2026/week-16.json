@@ -253,10 +253,10 @@
    "saturday": 12.01,
    "close": 11.97,
    "built_at": "2026-12-29T00:02:06Z",
-   "home_score": null,
-   "away_score": null,
-   "error": null,
-   "straight_up": null,
+   "home_score": 17,
+   "away_score": 10,
+   "error": 4.97,
+   "straight_up": "right",
    "note": null
   }
  ]
