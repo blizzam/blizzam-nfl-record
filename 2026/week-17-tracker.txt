@@ -1,9 +1,9 @@
 Blizzam NFL Model, 2026 Week 17: predicted home margin
-Built Thu Dec 31, 2026 11:02 ET. Positive: the home team wins by that many points.
+Built Thu Dec 31, 2026 13:56 ET. Positive: the home team wins by that many points.
 
 Home          | Visitor      | Kickoff (ET)     | Prediction
 --------------+--------------+------------------+-----------
-Cincinnati    | Baltimore    | 2026-12-31 20:15 |        9.4
+Cincinnati    | Baltimore    | 2026-12-31 20:15 |        9.7
 Jacksonville  | Washington   | 2027-01-02 16:30 |        8.8
 LA Chargers   | Kansas City  | 2027-01-02 20:00 |       -8.5
 Atlanta       | New Orleans  | 2027-01-03 13:00 |       -1.1
@@ -13,9 +13,9 @@ Dallas        | N.Y. Giants  | 2027-01-03 13:00 |        3.0
 Miami         | Buffalo      | 2027-01-03 13:00 |      -17.4
 N.Y. Jets     | Minnesota    | 2027-01-03 13:00 |       -1.4
 Tampa Bay     | LA Rams      | 2027-01-03 13:00 |       -1.2
-Tennessee     | Pittsburgh   | 2027-01-03 13:00 |       -2.5
+Tennessee     | Pittsburgh   | 2027-01-03 13:00 |       -2.0
 Arizona       | Las Vegas    | 2027-01-03 16:05 |       -5.8
 Chicago       | Detroit      | 2027-01-03 16:25 |        1.0
 San Francisco | Philadelphia | 2027-01-03 16:25 |       15.4
-New England   | Denver       | 2027-01-03 20:20 |       -3.5
-Green Bay     | Houston      | 2027-01-04 20:15 |        3.4
+New England   | Denver       | 2027-01-03 20:20 |       -3.6
+Green Bay     | Houston      | 2027-01-04 20:15 |        3.1
