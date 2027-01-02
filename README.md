@@ -10,7 +10,7 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Kickoff (ET) | Game | The Model says |
 | --- | --- | --- |
 | Thu 8:15 PM | [Ravens at Bengals](https://blizzam.com/h2h/2026_17_BAL_CIN) | Bengals by 9.7 |
-| Sat 4:30 PM | [Commanders at Jaguars](https://blizzam.com/h2h/2026_17_WAS_JAX) | Jaguars by 8.6 |
+| Sat 4:30 PM | [Commanders at Jaguars](https://blizzam.com/h2h/2026_17_WAS_JAX) | Jaguars by 8.4 |
 | Sat 8:00 PM | [Chiefs at Chargers](https://blizzam.com/h2h/2026_17_KC_LAC) | Chiefs by 8.6 |
 | Sun 1:00 PM | [Saints at Falcons](https://blizzam.com/h2h/2026_17_NO_ATL) | Saints by 1.2 |
 | Sun 1:00 PM | [Seahawks at Panthers](https://blizzam.com/h2h/2026_17_SEA_CAR) | Seahawks by 2.9 |
@@ -21,12 +21,12 @@ after. See them next to the betting line at [blizzam.com](https://blizzam.com/ma
 | Sun 1:00 PM | [Rams at Buccaneers](https://blizzam.com/h2h/2026_17_LA_TB) | Rams by 1.6 |
 | Sun 1:00 PM | [Steelers at Titans](https://blizzam.com/h2h/2026_17_PIT_TEN) | Steelers by 2.7 |
 | Sun 4:05 PM | [Raiders at Cardinals](https://blizzam.com/h2h/2026_17_LV_ARI) | Raiders by 6.1 |
-| Sun 4:25 PM | [Lions at Bears](https://blizzam.com/h2h/2026_17_DET_CHI) | Bears by 1.6 |
+| Sun 4:25 PM | [Lions at Bears](https://blizzam.com/h2h/2026_17_DET_CHI) | Bears by 1.8 |
 | Sun 4:25 PM | [Eagles at 49ers](https://blizzam.com/h2h/2026_17_PHI_SF) | 49ers by 16.1 |
 | Sun 8:20 PM | [Broncos at Patriots](https://blizzam.com/h2h/2026_17_DEN_NE) | Broncos by 3.5 |
 | Mon 8:15 PM | [Texans at Packers](https://blizzam.com/h2h/2026_17_HOU_GB) | Packers by 3.9 |
 
-Updated Sat Jan 2, 11:10 AM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
+Updated Sat Jan 2, 12:39 PM ET. A number can change until 10 minutes before kickoff. The last one posted is the one we score.
 
 ## Results
 
